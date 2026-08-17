@@ -40,4 +40,4 @@ AI 可以根据分析结论修改项目代码。为此需要定义明确的工�
 
 暂不提供自动化验收能力，最终效果由用户自行验收。
 
-下一个项目：根据开源的VSCode，改造自己的IDE；
+下一个项目：根据开源的[VSCode](https://github.com/microsoft/vscode)，改造自己的IDE；
